@@ -75,7 +75,7 @@ header {
 }
 
 .error-text {
-  color: red;
+  color: text-red-600;
   font-size: 12px;
   margin-top: 2px;
   display: block;

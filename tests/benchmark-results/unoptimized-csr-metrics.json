@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-10-06T16:08:30.426Z",
+  "timestamp": "2026-10-27T22:02:00.464Z",
   "environment": "Unoptimized CSR Baseline",
   "accessibility": [
     {
@@ -44,15 +44,8 @@
     },
     {
       "state": "Form Step 1 - Error State",
-      "violationsCount": 4,
+      "violationsCount": 3,
       "violations": [
-        {
-          "id": "color-contrast",
-          "impact": "serious",
-          "description": "Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds",
-          "nodesAffected": 1,
-          "helpUrl": "https://dequeuniversity.com/rules/axe/4.13/color-contrast?application=playwright"
-        },
         {
           "id": "heading-order",
           "impact": "moderate",
@@ -168,39 +161,79 @@
     {
       "milestone": "01_Initial_Page_Load",
       "domNodes": 25,
-      "durationMs": 783.3,
-      "jsHeapSizeMB": 9.54
+      "durationMs": 929.67,
+      "jsHeapSizeMB": 9.54,
+      "clsScore": 0,
+      "rawMovement": 0,
+      "fcpMs": 444,
+      "lcpMs": 444,
+      "longTaskMs": 51
     },
     {
       "milestone": "02_Accordion_1_Feed_Injection",
       "domNodes": 28,
-      "jsHeapSizeMB": 9.54
+      "durationMs": 273.03,
+      "jsHeapSizeMB": 9.54,
+      "clsScore": 0,
+      "rawMovement": 0.0234,
+      "fcpMs": 444,
+      "lcpMs": 444,
+      "longTaskMs": 51
     },
     {
       "milestone": "03_Form_Validation_Error_State",
       "domNodes": 33,
-      "jsHeapSizeMB": 9.54
+      "durationMs": 133.11,
+      "jsHeapSizeMB": 9.54,
+      "clsScore": 0,
+      "rawMovement": 0.0715,
+      "fcpMs": 444,
+      "lcpMs": 444,
+      "longTaskMs": 51
     },
     {
       "milestone": "04_Form_Step_2_Mounted",
       "domNodes": 35,
-      "jsHeapSizeMB": 9.54
+      "durationMs": 87.1,
+      "jsHeapSizeMB": 9.54,
+      "clsScore": 0,
+      "rawMovement": 0.075,
+      "fcpMs": 444,
+      "lcpMs": 444,
+      "longTaskMs": 51
     },
     {
       "milestone": "05_Activity_Stream_Expanded",
       "domNodes": 31,
-      "jsHeapSizeMB": 9.54
+      "durationMs": 13.54,
+      "jsHeapSizeMB": 9.54,
+      "clsScore": 0,
+      "rawMovement": 0.075,
+      "fcpMs": 444,
+      "lcpMs": 444,
+      "longTaskMs": 51
     },
     {
       "milestone": "06_Table_500_Rows_Mounted",
       "domNodes": 4036,
-      "durationMs": 284.98,
-      "jsHeapSizeMB": 9.54
+      "durationMs": 427.57,
+      "jsHeapSizeMB": 9.54,
+      "clsScore": 0,
+      "rawMovement": 0.1997,
+      "fcpMs": 444,
+      "lcpMs": 444,
+      "longTaskMs": 329
     },
     {
       "milestone": "07_Modal_Dialog_Opened",
       "domNodes": 4051,
-      "jsHeapSizeMB": 9.54
+      "durationMs": 296.04,
+      "jsHeapSizeMB": 9.54,
+      "clsScore": 0,
+      "rawMovement": 0.1997,
+      "fcpMs": 444,
+      "lcpMs": 444,
+      "longTaskMs": 4066
     }
   ]
 }
