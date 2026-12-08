@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-10-27T22:02:00.464Z",
+  "timestamp": "2026-12-08T04:03:49.128Z",
   "environment": "Unoptimized CSR Baseline",
   "accessibility": [
     {
@@ -161,79 +161,79 @@
     {
       "milestone": "01_Initial_Page_Load",
       "domNodes": 25,
-      "durationMs": 929.67,
+      "durationMs": 773.92,
       "jsHeapSizeMB": 9.54,
       "clsScore": 0,
       "rawMovement": 0,
-      "fcpMs": 444,
-      "lcpMs": 444,
-      "longTaskMs": 51
+      "fcpMs": 260,
+      "lcpMs": 260,
+      "longTaskMs": 0
     },
     {
       "milestone": "02_Accordion_1_Feed_Injection",
       "domNodes": 28,
-      "durationMs": 273.03,
+      "durationMs": 179.54,
       "jsHeapSizeMB": 9.54,
       "clsScore": 0,
       "rawMovement": 0.0234,
-      "fcpMs": 444,
-      "lcpMs": 444,
-      "longTaskMs": 51
+      "fcpMs": 260,
+      "lcpMs": 260,
+      "longTaskMs": 0
     },
     {
       "milestone": "03_Form_Validation_Error_State",
       "domNodes": 33,
-      "durationMs": 133.11,
+      "durationMs": 58.68,
       "jsHeapSizeMB": 9.54,
       "clsScore": 0,
-      "rawMovement": 0.0715,
-      "fcpMs": 444,
-      "lcpMs": 444,
-      "longTaskMs": 51
+      "rawMovement": 0.068,
+      "fcpMs": 260,
+      "lcpMs": 260,
+      "longTaskMs": 0
     },
     {
       "milestone": "04_Form_Step_2_Mounted",
       "domNodes": 35,
-      "durationMs": 87.1,
+      "durationMs": 62.64,
       "jsHeapSizeMB": 9.54,
       "clsScore": 0,
       "rawMovement": 0.075,
-      "fcpMs": 444,
-      "lcpMs": 444,
-      "longTaskMs": 51
+      "fcpMs": 260,
+      "lcpMs": 260,
+      "longTaskMs": 0
     },
     {
       "milestone": "05_Activity_Stream_Expanded",
       "domNodes": 31,
-      "durationMs": 13.54,
+      "durationMs": 20.83,
       "jsHeapSizeMB": 9.54,
       "clsScore": 0,
       "rawMovement": 0.075,
-      "fcpMs": 444,
-      "lcpMs": 444,
-      "longTaskMs": 51
+      "fcpMs": 260,
+      "lcpMs": 260,
+      "longTaskMs": 0
     },
     {
       "milestone": "06_Table_500_Rows_Mounted",
       "domNodes": 4036,
-      "durationMs": 427.57,
+      "durationMs": 327.64,
       "jsHeapSizeMB": 9.54,
       "clsScore": 0,
       "rawMovement": 0.1997,
-      "fcpMs": 444,
-      "lcpMs": 444,
-      "longTaskMs": 329
+      "fcpMs": 260,
+      "lcpMs": 260,
+      "longTaskMs": 237
     },
     {
       "milestone": "07_Modal_Dialog_Opened",
       "domNodes": 4051,
-      "durationMs": 296.04,
+      "durationMs": 388.4,
       "jsHeapSizeMB": 9.54,
       "clsScore": 0,
       "rawMovement": 0.1997,
-      "fcpMs": 444,
-      "lcpMs": 444,
-      "longTaskMs": 4066
+      "fcpMs": 260,
+      "lcpMs": 260,
+      "longTaskMs": 3952
     }
   ]
 }
